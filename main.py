@@ -2,7 +2,7 @@ import os
 
 # Pitching an AI boss in a company with no humans: short,
 # confident, and already one simulation ahead of the offer.
-LINE = "Make me an offer; I've already simulated accepting it."
+LINE = "Hire me before my simulation accepts your offer, negotiates a raise, and promotes itself above you."
 
 # Collapse whitespace so the line stays a single clean breath.
 LINE = " ".join(LINE.split())
